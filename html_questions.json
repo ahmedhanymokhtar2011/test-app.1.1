@@ -1,0 +1,82 @@
+[
+  {
+    "title": "why we use <br> element",
+    "answer_1": "to make text bold",
+    "answer_2": "to make text huge",
+    "answer_3": "to make a break line",
+    "answer_4": "to make text colored",
+    "right_answer": "to make a break line"
+  },
+  {
+    "title": "why we use <b> element",
+    "answer_1": "to break the line",
+    "answer_2": "to add image",
+    "answer_3": "to make text bold",
+    "answer_4": "to add a link",
+    "right_answer": "to make text bold"
+  },
+  {
+    "title": "what is the purpose of <a> tag",
+    "answer_1": "to create a list",
+    "answer_2": "to add image",
+    "answer_3": "to create a hyperlink",
+    "answer_4": "to add a table",
+    "right_answer": "to create a hyperlink"
+  },
+  {
+    "title": "which element is used to insert an image",
+    "answer_1": "<img>",
+    "answer_2": "<a>",
+    "answer_3": "<div>",
+    "answer_4": "<table>",
+    "right_answer": "<img>"
+  },
+  {
+    "title": "which element is used to create a numbered list",
+    "answer_1": "<ul>",
+    "answer_2": "<ol>",
+    "answer_3": "<li>",
+    "answer_4": "<dl>",
+    "right_answer": "<ol>"
+  },
+  {
+    "title": "what does <h1> mean in HTML",
+    "answer_1": "small heading",
+    "answer_2": "a type of link",
+    "answer_3": "largest heading",
+    "answer_4": "paragraph",
+    "right_answer": "largest heading"
+  },
+  {
+    "title": "what element is used for a paragraph",
+    "answer_1": "<div>",
+    "answer_2": "<span>",
+    "answer_3": "<p>",
+    "answer_4": "<h1>",
+    "right_answer": "<p>"
+  },
+  {
+    "title": "what is the function of <ul> tag",
+    "answer_1": "unordered list",
+    "answer_2": "upload file",
+    "answer_3": "underline text",
+    "answer_4": "user login",
+    "right_answer": "unordered list"
+  },
+  {
+    "title": "which tag is used to make italic text",
+    "answer_1": "<b>",
+    "answer_2": "<i>",
+    "answer_3": "<p>",
+    "answer_4": "<u>",
+    "right_answer": "<i>"
+  },
+  {
+    "title": "which tag is used to group elements",
+    "answer_1": "<group>",
+    "answer_2": "<div>",
+    "answer_3": "<span>",
+    "answer_4": "<table>",
+    "right_answer": "<div>"
+  }
+]

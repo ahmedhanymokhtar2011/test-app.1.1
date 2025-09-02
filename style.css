@@ -1,0 +1,180 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.quiz-app {
+    margin: 20px auto;
+    width: 800px;
+    max-width: 100%; /* يمنع العرض من الخروج عن الشاشة */
+    background-color: #f8f8f8;
+    padding: 15px;
+}
+
+.quiz-app .quiz-info {
+    display: flex;
+    flex-wrap: wrap; /* عشان العناصر تنزل تحت لو الشاشة صغيرة */
+    background-color: white;
+    padding: 20px;
+}
+
+.quiz-app .quiz-info .count {
+    flex: 1;
+    text-align: right;
+}
+
+.quiz-app .quiz-area {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.quiz-app .quiz-area h2 {
+    margin: 0;
+}
+
+.quiz-app .answer-area {
+    background-color: #fff;
+    padding: 0 20px 20px;
+}
+
+.quiz-app .answer-area .answer {
+    background-color: #f9f9f9;
+    padding: 15px;
+}
+
+.quiz-app .answer-area .answer:not(:last-child) {
+    border-bottom: 1px solid #000 !important;
+}
+
+.quiz-app .answer-area .answer input[type="radio"]:checked + label {
+    color: #0075ff;
+}
+
+.quiz-app .answer-area .answer label {
+    cursor: pointer;
+    font-weight: bold;
+    color: #777;
+    font-size: 14px;
+    margin-left: 5px;
+    position: relative;
+}
+
+.quiz-app .submit-button {
+    background-color: #0075ff;
+    display: block;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.quiz-app .submit-button:focus {
+    outline: none;
+}
+
+.quiz-app .submit-button:hover {
+    background-color: transparent;
+    color: #000;
+    border: 1px solid #0075ff;
+}
+
+.quiz-app .bullets {
+    border-top: 1px solid gray;
+    background-color: #fff;
+    display: flex;
+    padding: 20px;
+}
+
+.quiz-app .bullets .spans {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap; /* عشان النقاط تنزل تحت لو المكان ضيق */
+}
+
+.quiz-app .bullets .spans span {
+    width: 20px;
+    height: 20px;
+    background-color: rgb(201, 201, 201);
+    margin: 2px;
+    border-radius: 50%;
+}
+
+.quiz-app .bullets .spans span.on {
+    background-color: #0075ff;
+}
+
+.quiz-app .results span {
+    font-weight: bold;
+}
+
+.quiz-app .results span.bad {
+    color: red;
+}
+
+.quiz-app .results span.good {
+    color: green;
+}
+
+.quiz-app .results span.perfect {
+    color: #0075ff;
+}
+
+/* --------- الريسپونسيف --------- */
+@media (max-width: 900px) {
+    .quiz-app {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .quiz-app .quiz-info {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .quiz-app .quiz-info .count {
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    .quiz-app .submit-button {
+        font-size: 16px;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+    .quiz-app {
+        width: 95%;
+        padding: 8px;
+    }
+
+    .quiz-app .quiz-area h2 {
+        font-size: 18px;
+    }
+
+    .quiz-app .answer-area .answer label {
+        font-size: 13px;
+    }
+
+    .quiz-app .submit-button {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .quiz-app .bullets {
+        flex-direction: column;
+        align-items: center;
+    }
+}
